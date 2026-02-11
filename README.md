@@ -1,0 +1,2 @@
+# NovorOS
+Innovating the Future.
